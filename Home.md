@@ -8,5 +8,5 @@ Create a frontend that starts clamscan either on a file, within a directory or o
 
 Here is a rough concept (to be refinded over time).
 
-![AVScanner overview](https://github.com/wrogner/AVScanner/x_img/AVScanner.webp)``
+``![AVScanner overview](https://github.com/wrogner/AVScanner/x_img/AVScanner.webp)``
 
